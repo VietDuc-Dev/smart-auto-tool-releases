@@ -2,11 +2,11 @@
   "version": "1.0.2",
   "tag": "v1.0.2",
   "channel": "latest",
-  "pubDate": "2026-12-19T11:22:28.212Z",
+  "pubDate": "2026-12-27T16:10:06.005Z",
   "notes": "",
   "fileName": "SmartAutoTool-Setup-1.0.2.exe",
   "downloadUrl": "https://github.com/VietDuc-Dev/smart-auto-tool-releases/releases/download/v1.0.2/SmartAutoTool-Setup-1.0.2.exe",
-  "size": 132306080,
-  "sha256": "236a9ea8abc6e30a7c8c6f67b552b23bed9b29d6e5b78ceeedcf694a3213b0fc",
-  "sha512": "5mV04pmI4pDRE8sNWXNJq+VSSkg10y2jutuEj1QMMQShUxXMwZsu86kD3q4ILfdsRbj0j1R9XTFAyjL9xwEKtw=="
+  "size": 133644692,
+  "sha256": "945cd0bfe72843eea70956c5bb4336e6961004b8cff717c0d84196b186248bd5",
+  "sha512": "0wzMAM6tN6qY1Kc6nMqsdtepiK9/vHpE3UTvFaN8k7pD/PFR5LOoBWXI6BwCjUzqAzFzp9DAuc8KPO7e3zgu1g=="
 }
